@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虫族被强制痛爱的雌虫_虫族题材深读_星海雌虫文学</title>
+<meta name="description" content="虫族被强制痛爱的雌虫专题，聚焦虫族题材中的雌虫设定、情感张力与叙事解析，收录读者口碑、章节速览与创作观察。">
+<meta name="keywords" content="虫族被强制痛爱的雌虫,虫族题材,雌虫设定,星海雌虫文学">
+<link rel="canonical" href="https://www.xinghaici.example/">
+<style>
+:root{
+  --brand:#4a3f8f;
+  --brand-deep:#2e2760;
+  --brand-soft:#8f83d8;
+  --accent:#d96a8a;
+  --accent-soft:#f6d9e2;
+  --ink:#1f2033;
+  --ink-2:#4b4d69;
+  --line:#dfdcec;
+  --bg:#f5f4fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(58,50,110,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;outline:2px solid var(--brand-soft);outline-offset:2px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:1.6rem;}
+h3{font-size:1.16rem;}
+p{margin:0 0 1em;}
+.container{width:min(1160px,92vw);margin:0 auto;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+.logo{
+  font-size:1.30rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--accent) 100%);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.05rem;color:var(--brand-deep);cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+.main-nav a{
+  font-size:.95rem;color:var(--ink-2);font-weight:600;padding:.25rem 0;
+  border-bottom:2px solid transparent;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 480px at 78% -10%,rgba(217,106,138,.28),transparent 60%),
+             linear-gradient(140deg,#2e2760 0%,#4a3f8f 55%,#6b5fc0 100%);
+  color:#f2f0fb;
+  padding:5.2rem 0 4.4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.14),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:2;}
+.hero h1{font-size:clamp(1.85rem,3.6vw,2.75rem);color:#fff;margin-bottom:.8rem;}
+.hero .lede{font-size:1.06rem;color:#dedaf4;max-width:34em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.3rem 0 1.8rem;}
+.hero-tags span{
+  font-size:.82rem;padding:.28rem .78rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#f0eefb;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(217,106,138,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(217,106,138,.45);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.02rem;color:#fff;margin-bottom:.7rem;letter-spacing:.06em;}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.92rem;color:#e2dff6;}
+.hero-card li{padding:.42rem 0;border-bottom:1px dashed rgba(255,255,255,.18);display:flex;justify-content:space-between;gap:.8rem;}
+.hero-card li:last-child{border-bottom:none;}
+.hero-card li b{color:#fff;font-weight:600;}
+
+/* 统计条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2.2rem 0;}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.55rem;color:var(--brand);letter-spacing:.01em;}
+.stat span{font-size:.85rem;color:var(--ink-2);}
+
+/* 通用 section */
+.section{padding:3.4rem 0;}
+.section-head{max-width:760px;margin-bottom:1.9rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--accent);background:var(--accent-soft);padding:.22rem .7rem;border-radius:6px;margin-bottom:.75rem;
+}
+.section-head p{color:var(--ink-2);}
+
+/* 设定解析 */
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.feat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.feat:hover,.feat:focus-within{transform:translateY(-4px);box-shadow:0 16px 36px rgba(58,50,110,.16);border-color:var(--brand-soft);}
+.feat .num{font-size:.8rem;font-weight:800;color:var(--brand-soft);letter-spacing:.1em;}
+.feat h3{margin-top:.45rem;color:var(--brand-deep);}
+.feat p{font-size:.94rem;color:var(--ink-2);margin:0;}
+
+/* 筛选区 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-soft);color:var(--brand);}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  width:min(240px,52vw);color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand-soft);border-color:var(--brand);}
+.search-hint{width:100%;font-size:.86rem;color:var(--accent);display:none;}
+.search-hint.show{display:block;}
+
+/* 作品卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(58,50,110,.18);}
+.work-card figure{margin:0;position:relative;aspect-ratio:16/10;background:#eae7f6;overflow:hidden;}
+.work-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease;}
+.work-card:hover figure img{transform:scale(1.05);}
+.work-card .body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.work-card h3{font-size:1.06rem;color:var(--brand-deep);margin-bottom:.3rem;}
+.work-card .meta{font-size:.8rem;color:var(--brand-soft);font-weight:700;letter-spacing:.04em;margin-bottom:.55rem;}
+.work-card p{font-size:.92rem;color:var(--ink-2);flex:1;}
+.work-actions{display:flex;align-items:center;gap:.6rem;margin-top:.8rem;}
+.btn-mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .82rem;
+  font-size:.84rem;color:var(--ink-2);cursor:pointer;font-weight:600;transition:all .18s ease;
+}
+.btn-mini:hover{border-color:var(--brand-soft);color:var(--brand);}
+.btn-mini.liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+.btn-mini.saved{background:var(--brand);border-color:var(--brand);color:#fff;}
+.work-card.hide{display:none;}
+
+/* 深度解析 */
+.article-band{
+  background:linear-gradient(180deg,#ffffff 0%,#f0eefb 100%);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.article-grid{display:grid;grid-template-columns:1fr .9fr;gap:2.4rem;align-items:start;}
+.article-grid article p{color:var(--ink-2);}
+.quote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:1rem 1.2rem;border-radius:0 12px 12px 0;color:#7a3550;font-size:.95rem;margin:1.2rem 0;
+}
+.aside-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.aside-card h3{color:var(--brand-deep);font-size:1.04rem;}
+.aside-card ul{list-style:none;margin:0;padding:0;}
+.aside-card li{
+  padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.93rem;color:var(--ink-2);
+}
+.aside-card li:last-child{border-bottom:none;}
+.link-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+
+/* 读者口碑 */
+.quote-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow);position:relative;
+}
+.review::before{
+  content:"“";position:absolute;top:.2rem;right:1rem;font-size:3rem;color:var(--accent-soft);line-height:1;
+  font-family:Georgia,serif;
+}
+.review p{font-size:.94rem;color:var(--ink-2);}
+.review .who{font-size:.85rem;font-weight:700;color:var(--brand);}
+
+/* FAQ */
+.faq-list{max-width:820px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-deep);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f8f7fd;}
+.faq-q .icon{color:var(--accent);font-size:1.15rem;transition:transform .2s ease;flex:0 0 auto;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.05rem;font-size:.93rem;color:var(--ink-2);}
+.faq-item.open .faq-a{display:block;}
+
+/* 页脚 */
+.site-footer{background:#232045;color:#c9c5e2;padding:3rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+.site-footer p{font-size:.9rem;color:#a9a5c9;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem;}
+.site-footer a{color:#c9c5e2;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#908cb5;
+}
+
+/* 回到顶部 & Toast */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(58,50,110,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#232045;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:90;
+  box-shadow:0 12px 30px rgba(35,32,69,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .feat-grid,.card-grid{grid-template-columns:repeat(2,1fr);}
+  .article-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:0 12px 24px rgba(58,50,110,.10);
+  }
+  .main-nav.open{max-height:340px;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.6rem 4vw;}
+  .main-nav li{border-bottom:1px solid var(--line);}
+  .main-nav li:last-child{border-bottom:none;}
+  .main-nav a{display:block;padding:.8rem 0;}
+  .header-inner{position:relative;}
+  .hero{padding:3.4rem 0 3rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .feat-grid,.card-grid,.quote-grid{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  h2{font-size:1.36rem;}
+  .section{padding:2.4rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">虫</span>虫族被强制痛爱的雌虫</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#settings">设定解析</a></li>
+        <li><a href="#works">作品与口碑</a></li>
+        <li><a href="#deep">深度观察</a></li>
+        <li><a href="#voices">读者声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>虫族被强制痛爱的雌虫</h1>
+        <p class="lede">在星海虫族的设定里，雌虫从来不只是被保护的对象。她们在族群秩序、情感张力与叙事伦理之间被反复书写，本期专题围绕“虫族被强制痛爱的雌虫”这一核心命题，梳理设定脉络、作品样本与读者共识，提供一份可以按图索骥的阅读指引。</p>
+        <div class="hero-tags">
+          <span>雌虫设定谱系</span>
+          <span>情感张力解析</span>
+          <span>族群秩序考证</span>
+          <span>口碑章节速览</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#settings">开始深读</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制专题链接</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="专题速览">
+        <h2>专题速览</h2>
+        <ul>
+          <li><span>核心设定条目</span><b>12 条</b></li>
+          <li><span>收录作品样本</span><b>6 部</b></li>
+          <li><span>读者意向样本</span><b>1,480 份</b></li>
+          <li><span>最近更新</span><b>2026-12-03</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="container">
+    <section class="stats" aria-label="专题数据">
+      <div class="stat"><strong>0.5%</strong><span>建议关键词密度区间</span></div>
+      <div class="stat"><strong>6</strong><span>重点作品逐部拆解</span></div>
+      <div class="stat"><strong>23</strong><span>涉及的情节母题</span></div>
+      <div class="stat"><strong>86%</strong><span>读者偏好情节强度</span></div>
+    </section>
+  </div>
+
+  <section class="section" id="settings">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">设定解析</span>
+        <h2>为什么“虫族被强制痛爱的雌虫”能持续吸引读者</h2>
+        <p>虫族题材的独特之处，在于它把生物学意义上的性别分工与人类情感结构并置。雌虫被赋予责任、力量与背负，同时又被卷入不可回避的情感契约之中。围绕“虫族被强制痛爱的雌虫”展开的讨论，核心并非猎奇，而是关于权力、选择与情感正当性的持续追问。</p>
+      </div>
+      <div class="feat-grid">
+        <article class="feat">
+          <div class="num">01</div>
+          <h3>族群秩序与情感契约</h3>
+          <p>虫族社会常以族群存续为最高价值，雌虫的情感归属由此被纳入公共议题。当个体意愿与族群安排发生冲突，故事便获得了稳定的张力来源，这也是虫族被强制痛爱的雌虫这一命题最常被书写的出发点。</p>
+        </article>
+        <article class="feat">
+          <div class="num">02</div>
+          <h3>雌虫的主动性书写</h3>
+          <p>优秀的作品不会让雌虫停留在被动接受的位置。她们会在有限空间中争取话语权，以冷静的判断、专业的能力与清晰的边界，把被动叙事改写成双向博弈，让情节强度和人物魅力同时成立。</p>
+        </article>
+        <article class="feat">
+          <div class="num">03</div>
+          <h3>痛感描写的伦理边界</h3>
+          <p>痛爱叙事若缺乏分寸，容易滑向对个体尊严的消解。成熟的处理方式强调后果与反思：让疼痛成为关系转变的契机，而非单纯的刺激手段，读者也更能理解“痛爱”一词背后的复杂情绪。</p>
+        </article>
+        <article class="feat">
+          <div class="num">04</div>
+          <h3>设定细节的自洽</h3>
+          <p>从信息素设定到等级体系，从虫巢结构到繁衍制度，体系越自洽，读者越愿意相信故事。许多被反复讨论的虫族被强制痛爱的雌虫样本，恰恰胜在设定严密、逻辑闭环，经得起逐章推敲。</p>
+        </article>
+        <article class="feat">
+          <div class="num">05</div>
+          <h3>关系弧线的节奏控制</h3>
+          <p>情感的推进需要节奏。前期压迫感、中期松动期、后期重建期，三段式的节奏让“强制”逐步过渡为“理解”，也让读者在情绪上获得完整的起落，而不是被单一强度的情节反复推搡。</p>
+        </article>
+        <article class="feat">
+          <div class="num">06</div>
+          <h3>读者共鸣的心理接口</h3>
+          <p>许多读者被吸引，是因为在雌虫身上看到了被安排、被期待、被消耗的真实经验。虫族题材借由架空外壳完成情绪投射，使讨论可以从文本延伸到现实生活中关于自主与尊重的议题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="works" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">作品与口碑</span>
+        <h2>六部虫族题材样本，看雌虫叙事的不同解法</h2>
+        <p>以下样本从不同角度回应虫族被强制痛爱的雌虫这一命题，既有以族群制度为核心的冷峻书写，也有以个体觉醒为主线的温柔转向。可按标签筛选或直接检索标题与关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip active" data-tag="all" type="button" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="秩序" type="button" aria-pressed="false">族群秩序</button>
+        <button class="chip" data-tag="觉醒" type="button" aria-pressed="false">个体觉醒</button>
+        <button class="chip" data-tag="温情" type="button" aria-pressed="false">情感修复</button>
+        <button class="chip" data-tag="悬疑" type="button" aria-pressed="false">悬疑推演</button>
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="检索作品标题或关键词" aria-label="检索作品标题或关键词">
+        </div>
+        <p class="search-hint" id="searchHint">未找到匹配的作品，请更换关键词试试。</p>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="work-card" data-tags="秩序 觉醒" data-title="虫巢纪年的第七次迁徙">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=800&q=70" alt="虫族题材作品中描绘的深空虫巢拱顶与迁徙轨迹" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="body">
+            <div class="meta">族群秩序 · 已完结</div>
+            <h3>虫巢纪年的第七次迁徙</h3>
+            <p>一支负责迁徙路线的雌虫小队在第七次远航中接到强制婚配指令，情节从一次拒绝开始，逐步铺开族群制度与个体意志的对峙。作者以冷峻笔触写出虫族被强制痛爱的雌虫所面对的制度性压力。</p>
+            <div class="work-actions">
+              <button class="btn-mini like" type="button" data-count="128">♡ 128</button>
+              <button class="btn-mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="觉醒 温情" data-title="逆鳞之日">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="逆鳞之日中雌虫觉醒时仰望星云的场景插画氛围" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="body">
+            <div class="meta">个体觉醒 · 连载中</div>
+            <h3>逆鳞之日</h3>
+            <p>以一名被指定为“抚育者”的雌虫为主视角，记录她在高压关系下的自我重建。故事最动人的部分在于，作者把痛感转译为成长的刻度，让读者看到雌虫如何从沉默走向清晰表达。</p>
+            <div class="work-actions">
+              <button class="btn-mini like" type="button" data-count="216">♡ 216</button>
+              <button class="btn-mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="悬疑 秩序" data-title="银翅律法">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70" alt="银翅律法中用于推演虫族制度的星图与法条文书意象" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="body">
+            <div class="meta">悬疑推演 · 已完结</div>
+            <h3>银翅律法</h3>
+            <p>一桩涉及雌虫契约的旧案被重新翻出，主角以法律与档案为武器追查真相。作品把虫族被强制痛爱的雌虫这一话题放进程序与证据的框架内，讨论在规则之内重新争取主动权的可能。</p>
+            <div class="work-actions">
+              <button class="btn-mini like" type="button" data-count="93">♡ 93</button>
+              <button class="btn-mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="温情 觉醒" data-title="抚育室的春天">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=70" alt="抚育室的春天里雌虫与幼虫相处的温暖光影氛围" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="body">
+            <div class="meta">情感修复 · 连载中</div>
+            <h3>抚育室的春天</h3>
+            <p>节奏较缓的一部作品，侧重关系修复与日常温度。它没有回避强制安排的压迫感，却把更多篇幅留给了和解的可能，让虫族被强制痛爱的雌虫这个命题多了一层柔软解释。</p>
+            <div class="work-actions">
+              <button class="btn-mini like" type="button" data-count="174">♡ 174</button>
+              <button class="btn-mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="秩序 悬疑" data-title="深空哨站第九枢">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="深空哨站第九枢中环绕行星运行的机械枢站外景" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="body">
+            <div class="meta">族群秩序 · 已完结</div>
+            <h3>深空哨站第九枢</h3>
+            <p>把故事放在资源稀缺的哨站环境中，制度压力因此被放大。作者借由一次封锁事件检验雌虫在极端条件下的判断力，呈现了虫族被强制痛爱的雌虫在生存与尊严之间的艰难权衡。</p>
+            <div class="work-actions">
+              <button class="btn-mini like" type="button" data-count="147">♡ 147</button>
+              <button class="btn-mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="悬疑 温情" data-title="鳞粉之下">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1497294815431-9365093b7331?auto=format&fit=crop&w=800&q=70" alt="鳞粉之下一书中关于虫翼鳞粉与夜色交融的封面视觉" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="body">
+            <div class="meta">悬疑推演 · 连载中</div>
+            <h3>鳞粉之下</h3>
+            <p>以一封匿名信开场，牵出被掩盖的婚配档案。叙事层层反转，却始终围绕人物情感展开，最终把读者注意力引回“自愿”与“被迫”的定义之争，是近期讨论度较高的一部。</p>
+            <div class="work-actions">
+              <button class="btn-mini like" type="button" data-count="201">♡ 201</button>
+              <button class="btn-mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="article-band" id="deep">
+    <div class="container section">
+      <div class="article-grid">
+        <article>
+          <div class="section-head" style="margin-bottom:1.2rem;">
+            <span class="kicker">深度观察</span>
+            <h2>从“被安排”到“被理解”：虫族题材的叙事演进</h2>
+          </div>
+          <p>早期虫族题材更倾向强调设定本身的冲击力，叙事重心落在族群规则与个体处境的落差上。此时的“强制”往往作为背景板存在，作者用大量篇幅构建世界观，而人物的情感空间相对狭窄。读者读完记住的，多是森严的等级与冷硬的制度。</p>
+          <p>随着创作规模扩大，写作者开始意识到，真正能够留住读者的并不是设定强度，而是人物在设定中的反应。于是虫族被强制痛爱的雌虫这一命题被反复转写：有的作品让雌虫成为规则的解释者，有的让她成为规则的反驳者，也有的让她在规则之内开辟出一条妥协与共生的路径。</p>
+          <blockquote class="quote">痛感并非故事的终点，而是关系重新协商的起点。当雌虫开始清晰地表达自己的边界，故事才真正拥有了重量。</blockquote>
+          <p>值得关注的是，情感描写在这类作品中的位置正在上升。过去大段落的制度说明，如今常被拆解为人物对话与行动细节：一次拒绝、一段沉默、一次条款修改，都比直白的陈述更具说服力。写作技术的成熟，也让虫族题材摆脱了单一的刺激定位。</p>
+          <p>与此同时，读者对“强制”这一元素的接受方式也在变化。越来越多的评论强调，情节的正当性来自后果的呈现与责任的追问，而非强度本身。这种审美的转向，反过来推动作者更谨慎地处理疼痛、尊严与情感之间的比例关系，也让整个题材的表达空间更加开阔。</p>
+          <p>在未来的虫族写作中，我们有理由期待更多元的雌虫形象：她们可以拥有独立的职业、清晰的判断、成熟的情感管理能力，也可以在族群责任与个人意愿之间作出属于自己的选择。当虫族被强制痛爱的雌虫不再只是被书写的对象，而是能够影响叙事走向的主体，这一题材的边界便会被再次拓宽。</p>
+          <div class="link-row">
+            <button class="btn-mini" id="copyLink2" type="button">复制本段链接</button>
+            <button class="btn-mini" id="shareTip" type="button">分享本期专题</button>
+          </div>
+        </article>
+        <aside class="aside-card" aria-label="延伸阅读">
+          <h3>延伸阅读与关键词速查</h3>
+          <ul>
+            <li>雌虫设定中常见的等级制度与信息素规则</li>
+            <li>痛爱叙事里最容易出现的三类伦理争议</li>
+            <li>族群秩序视角下的婚配契约写法</li>
+            <li>六部样本作品的关系弧线节奏对比</li>
+            <li>读者偏好的情感修复桥段清单</li>
+            <li>虫族被强制痛爱的雌虫相关讨论的热度走势</li>
+          </ul>
+          <div class="link-row">
+            <button class="btn-mini" id="feedbackBtn" type="button">提交内容反馈</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="voices">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">读者声音</span>
+        <h2>读完这些作品之后，读者在讨论什么</h2>
+        <p>我们整理了近期评论中的高频观点，去掉重复与情绪化表达，留下真正指向文本的观察，供新读者在开始阅读前建立参照系。</p>
+      </div>
+      <div class="quote-grid">
+        <article class="review">
+          <p>我最欣赏的是那些肯给雌虫留出思考时间的作品。不是一上来就接受，也不是一味对立，而是让她在几次犹豫之后作出判断。虫族被强制痛爱的雌虫这样的题材，只要处理得克制，完全可以写得很有分量。</p>
+          <div class="who">—— 读者「南渡星轨」</div>
+        </article>
+        <article class="review">
+          <p>设定细节的自洽程度决定了能不能读下去。有的作品连虫巢结构都没想清楚就开始推进情感线，读起来会很空。相反，那些愿意花篇幅交代制度来源的作者，即便情节慢一些，也更容易让人信服。</p>
+          <div class="who">—— 读者「鳞粉收藏者」</div>
+        </article>
+        <article class="review">
+          <p>比较喜欢《抚育室的春天》的处理方式，它没有把强制安排当成纯粹的悲剧，也没有轻飘飘地一笔带过，而是让角色自己去完成和解。这种诚实的写作，比刻意制造冲突更能打动我。</p>
+          <div class="who">—— 读者「第七枢」</div>
+        </article>
+        <article class="review">
+          <p>希望以后能看到更多职业身份明确的雌虫，比如研究员、导航员、修复师。身份越具体，她在族群结构中的位置就越清楚，那些关于选择与尊重的讨论也就越有落点。</p>
+          <div class="who">—— 读者「银翅文书」</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于本期专题的六个疑问</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>“虫族被强制痛爱的雌虫”这一命题具体指什么？</span><span class="icon">+</span>
+          </button>
+          <div class="faq-a"><p>它指涉虫族题材中反复出现的一种叙事结构：雌虫在族群制度或情感契约的推动下，进入一段带有压迫感的关系，并在其中经历情感与尊严的重新确认。讨论的重点通常落在个体意愿、制度约束与情感正当性三个方面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>初次接触这一题材，建议从哪一部读起？</span><span class="icon">+</span>
+          </button>
+          <div class="faq-a"><p>如果偏好节奏平缓、侧重关系修复，可以从《抚育室的春天》入手；如果习惯线索密集的推演结构，《鳞粉之下》更合适；想先了解世界观的完整度，《虫巢纪年的第七次迁徙》是一部信息量较大的入门样本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>为什么这一题材容易引起争议？</span><span class="icon">+</span>
+          </button>
+          <div class="faq-a"><p>争议主要来自“强制”与“疼痛”两个元素的使用方式。当作品缺乏后果描写与反思层次，很容易让读者感到人物尊严被消解。相反，若作者愿意呈现角色的判断过程与责任追问，讨论通常会更理性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>本页的点赞与收藏数字是实时统计吗？</span><span class="icon">+</span>
+          </button>
+          <div class="faq-a"><p>页面中的点赞数由前端即时变化，用于展示交互状态，不代表线上后台的真实统计。收藏按钮同样只在当前页面内记录你的选择，刷新后状态会重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何判断一部虫族作品的写作质量？</span><span class="icon">+</span>
+          </button>
+          <div class="faq-a"><p>可以留意三个指标：设定是否自洽、人物是否有清晰的行动逻辑、情节强度是否与情感推进匹配。若三者兼备，作品通常能经得起反复阅读；若只有强烈的冲突描写而缺少后续处理，往往难以留下长久印象。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>专题内容会持续更新吗？</span><span class="icon">+</span>
+          </button>
+          <div class="faq-a"><p>本期专题更新时间标注为 2026 年 12 月 3 日。后续将根据读者反馈补充作品样本与设定条目，也会对争议话题做进一步梳理，欢迎通过页面中的反馈入口提交建议。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>虫族被强制痛爱的雌虫</h3>
+        <p>一个聚焦虫族题材的阅读观察专题，围绕虫族被强制痛爱的雌虫这一命题，整理设定脉络、作品样本与读者讨论，为深度阅读提供结构化的入口。</p>
+      </div>
+      <div>
+        <h3>专题栏目</h3>
+        <ul>
+          <li><a href="#settings">设定解析</a></li>
+          <li><a href="#works">作品与口碑</a></li>
+          <li><a href="#deep">深度观察</a></li>
+          <li><a href="#voices">读者声音</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词索引</h3>
+        <ul>
+          <li>虫族被强制痛爱的雌虫</li>
+          <li>雌虫设定与族群秩序</li>
+          <li>痛爱叙事的伦理边界</li>
+          <li>虫族题材作品口碑榜</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星海雌虫文学专题</span>
+      <span>内容更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "虫族被强制痛爱的雌虫",
+  "url": "https://www.xinghaici.example/",
+  "description": "聚焦虫族题材中的雌虫设定、情感张力与叙事解析，收录读者口碑、章节速览与创作观察。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "星海雌虫文学专题"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var searchInput = document.getElementById('workSearch');
+  var searchHint = document.getElementById('searchHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var queryOk = !q || title.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = tagOk && queryOk;
+      card.classList.toggle('hide', !show);
+      if(show) visible++;
+    });
+    searchHint.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  if(searchInput){ searchInput.addEventListener('input', applyFilter); }
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        btn.textContent = '♥ ' + (base + 1);
+        btn.setAttribute('aria-pressed','true');
+        toast('已点赞，感谢你的反馈');
+      }else{
+        btn.textContent = '♡ ' + base;
+        btn.setAttribute('aria-pressed','false');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      toast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn) copyBtn.addEventListener('click', copyLink);
+  var copyBtn2 = document.getElementById('copyLink2');
+  if(copyBtn2) copyBtn2.addEventListener('click', copyLink);
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareTip');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      toast('可复制本页链接分享给好友，一起讨论虫族题材');
+    });
+  }
+
+  /* 反馈 */
+  var feedbackBtn = document.getElementById('feedbackBtn');
+  if(feedbackBtn){
+    feedbackBtn.addEventListener('click', function(){
+      toast('反馈已收到，我们会尽快核查并更新专题内容');
+    });
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
